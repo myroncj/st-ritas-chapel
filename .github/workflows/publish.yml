@@ -1,0 +1,21 @@
+# GitHub Pages serves the gh-pages branch. This keeps it a copy of main,
+# so any edit to main (for example, adding Mass timings) goes live by itself.
+name: Publish site
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: publish-site
+  cancel-in-progress: true
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+      - name: Copy main to gh-pages
+        run: git push --force origin HEAD:refs/heads/gh-pages

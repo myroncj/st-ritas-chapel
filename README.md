@@ -50,9 +50,9 @@ python3 -m http.server 8000
 # open http://localhost:8000
 ```
 
-## Publish with GitHub Pages
+## Live site
 
-Go to Settings → Pages → Deploy from a branch → `main` / root. The site will be at `https://myroncj.github.io/st-ritas-chapel/`. The Open Graph image URL in `index.html` already points there, so WhatsApp link previews will show the hero.
+The site is live at **https://myroncj.github.io/st-ritas-chapel/**. GitHub Pages serves the `gh-pages` branch, and the **Publish site** workflow (`.github/workflows/publish.yml`) copies `main` to `gh-pages` on every push. Work on `main` as usual, and the site updates a minute or two later. The Open Graph image points at the live site, so WhatsApp link previews show the hero.
 
 ## Facts and sources
 
