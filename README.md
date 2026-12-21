@@ -52,7 +52,7 @@ python3 -m http.server 8000
 
 ## Publish with GitHub Pages
 
-Go to Settings → Pages → Deploy from a branch → `main` / root. The site will be at `https://myroncj.github.io/st-rita-carona-christmas/`. The Open Graph image URL in `index.html` already points there, so WhatsApp link previews will show the hero.
+Go to Settings → Pages → Deploy from a branch → `main` / root. The site will be at `https://myroncj.github.io/st-ritas-chapel/`. The Open Graph image URL in `index.html` already points there, so WhatsApp link previews will show the hero.
 
 ## Facts and sources
 
