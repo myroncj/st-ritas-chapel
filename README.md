@@ -10,7 +10,7 @@ It is one self-contained `index.html` with no framework, no build step and no tr
 
 | Section | What it does |
 | --- | --- |
-| **Hero** | A WebGL night sky with twinkling, parallax stars. A Goan paper star lantern swings on real pendulum physics and chimes when tapped. St. Rita's rose petals drift down in place of snow. The chapel is an original illustration with fairy lights. The countdown runs to midnight in Carona, with the visitor's own local time. |
+| **Hero** | A WebGL night sky with twinkling, parallax stars. A Goan paper star lantern swings on real pendulum physics and chimes when tapped. St. Rita's rose petals drift down in place of snow. The chapel is an original illustration with fairy lights. The greeting follows the season by itself: a countdown to Christmas, "Ailim Natalam" on the day, a countdown to the New Year, then New Year wishes until the season ends on 10 January. Each countdown shows the visitor's own local time. |
 | **The rose that bloomed in winter** | St. Rita's winter-rose story. A rose opens petal by petal as you scroll, driven by CSS scroll-driven animations. |
 | **Days of the season** | From the fourth Sunday of Advent to the Baptism of the Lord. Each day goes into Google Calendar or an `.ics` file, and a world clock shows when midnight strikes in Carona for Goans in Dubai, Doha, Kuwait, London, Lisbon, Toronto and Sydney. |
 | **Every house hangs a star** | Design a Goan star (points, paper, edging, tails), then hang it over the chapel. A view transition flies it up to the hero. |
@@ -56,7 +56,7 @@ The site is live at **https://myroncj.github.io/st-ritas-chapel/**. GitHub Pages
 
 ## Facts and sources
 
-- The chapel was established in Carona in 1864 with a resident chaplain ([St. Thomas Church, Aldona: history](https://stthomaschurchaldona.com/history/)). St. Thomas Church, Aldona was built in 1596 on the banks of the Mapusa river.
+- The chapel's history, regular Mass times, address and feast come from [St. Rita's Chapel, Carona](https://stritachapelcarona.in/): devotion since 1764, the present chapel blessed on 28 June 1864. Its founding with a resident chaplain is also in the [St. Thomas Church, Aldona history](https://stthomaschurchaldona.com/history/). St. Thomas Church was built in 1596 on the banks of the Mapusa river.
 - St. Rita (1381–1457), the winter rose and figs, beatification (1626) and canonisation (1900): [Santuario di Santa Rita da Cascia](https://santaritadacascia.org/the-saint/symbology/?lang=en), [Vatican News](https://www.vaticannews.va/en/saints/05/22/st--rita-of-cascia--agostinian.html).
 - Kuswar, consoada, stars and cribs: The Goan, Gomantak Times, Herald Goa, Navhind Times, Outlook Traveller.
 

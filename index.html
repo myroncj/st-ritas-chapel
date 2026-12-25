@@ -270,6 +270,12 @@ a{color:inherit;text-underline-offset:.2em}
 <style>
 .season-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(36px,6vw,96px);align-items:start}
 .season .lede{font-size:18px}
+.regular{margin:24px 0 6px;padding:18px 20px 6px;border-radius:20px;background:#fff;box-shadow:0 18px 40px -26px rgba(96,20,44,.5)}
+.regular h3{font:700 17px/1.3 var(--sans);margin:0 0 4px}
+.regular ul{list-style:none;margin:0;padding:0}
+.regular li{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:9px 0;border-bottom:1px solid var(--line);font-size:16px}
+.regular li b{text-align:right}
+.regular p{font-size:14px;color:var(--muted);margin:10px 0 12px}
 .zh{font:700 17px/1.3 var(--sans);margin:30px 0 4px}
 .zones{list-style:none;margin:0;padding:0}
 .zones li{display:flex;justify-content:space-between;gap:14px;padding:11px 0;border-bottom:1px solid var(--line);font-size:16px}
@@ -306,8 +312,17 @@ a{color:inherit;text-underline-offset:.2em}
   <div class="wrap season-grid">
     <div>
       <h2 id="season-title">Days of the season</h2>
-      <p class="lede">From the last Sunday of Advent to the Baptism of the Lord. Mass timings at St. Rita's will appear beside each day as the chapel announces them, with the time where you are.</p>
-      <h3 class="zh">When midnight strikes in Carona</h3>
+      <p class="lede">From the last Sunday of Advent to the Baptism of the Lord. Add any day to your calendar with the button beside it.</p>
+      <div class="regular">
+        <h3>Regular Masses at St. Rita's</h3>
+        <ul>
+          <li><span>Sundays</span><b>7:00 and 8:30 a.m., in Konkani</b></li>
+          <li><span>Monday to Saturday</span><b>7:00 a.m.</b></li>
+          <li><span>Confession</span><b>Saturdays, 6 to 7 p.m., or by appointment</b></li>
+        </ul>
+        <p>From <a href="https://stritachapelcarona.in/" target="_blank" rel="noopener">the chapel's website</a>. Times can change over the Christmas season, so check the chapel's notices.</p>
+      </div>
+      <h3 class="zh" id="zh">When midnight strikes in Carona</h3>
       <ul class="zones" id="zones" aria-label="Midnight in Carona around the world"></ul>
       <button class="btn ghost all" type="button" id="all-ics">Add the whole season to your calendar</button>
     </div>
@@ -593,7 +608,9 @@ legend,.flabel{font-weight:700;margin-bottom:10px;display:block;padding:0}
 
 <style>
 .visit-grid{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(36px,6vw,96px);align-items:start}
-address{font-style:normal;font-size:clamp(20px,2vw,24px);line-height:1.45;margin:0 0 26px}
+address{font-style:normal;font-size:clamp(20px,2vw,24px);line-height:1.45;margin:0 0 12px}
+.feast{color:var(--candle);font-weight:600;margin:0 0 24px}
+.follow{font-size:15px;color:var(--muted);margin-top:22px}
 .visit h3{font-size:clamp(28px,3vw,36px);margin-bottom:.45em}
 .tl{position:relative;height:260px;margin:30px 0 0;padding:0;list-style:none}
 .tl::before{content:"";position:absolute;left:0;right:0;top:50%;height:2px;background:linear-gradient(90deg,var(--line),var(--rose))}
@@ -616,22 +633,23 @@ address{font-style:normal;font-size:clamp(20px,2vw,24px);line-height:1.45;margin
   <div class="wrap visit-grid">
     <div>
       <h2 id="visit-title">Find the chapel</h2>
-      <address>St. Rita of Cascia Chapel<br>Carona, Aldona<br>Bardez, North Goa 403508</address>
+      <address>St. Rita's Chapel<br>Carona, Aldona<br>Bardez, North Goa 403508</address>
+      <p class="feast">St. Rita's feast is kept here on 22 May.</p>
       <div class="row">
-        <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=St+Rita+of+Cascia+Chapel+Carona+Aldona+Goa" target="_blank" rel="noopener">Get directions</a>
-        <a class="btn ghost" href="https://stthomaschurchaldona.com/" target="_blank" rel="noopener">St. Thomas parish, Aldona</a>
+        <a class="btn" href="https://www.google.com/maps/dir/?api=1&amp;destination=15.5780688,73.8725281" target="_blank" rel="noopener">Get directions</a>
+        <a class="btn ghost" href="https://stritachapelcarona.in/" target="_blank" rel="noopener">The chapel's website</a>
       </div>
+      <p class="follow">Follow the chapel on <a href="https://www.facebook.com/stritachapelcarona" target="_blank" rel="noopener">Facebook</a> and <a href="https://youtube.com/@st.ritaschapelcarona1959" target="_blank" rel="noopener">YouTube</a>, and its youth group on <a href="https://www.instagram.com/st_rita_youth_carona" target="_blank" rel="noopener">Instagram</a>.</p>
     </div>
     <div>
       <h3>Two stories meet in Carona</h3>
-      <p>The chapel was established in 1864 with a resident chaplain. It is one of the chapels of the parish of St. Thomas the Apostle in Aldona, whose church was built in 1596 on the banks of the Mapusa river.</p>
+      <p>Devotion to St. Rita here is older than the chapel. In 1764 a priest of Carona's Vaz family, then a missionary in Africa, brought her statue to his family home and, with the Archbishop of Goa's permission, opened a small chapel in the house. The present chapel was blessed on 28 June 1864, when a confraria in her name was formed. It belongs to the parish of St. Thomas the Apostle, Aldona, whose church was built in 1596 on the banks of the Mapusa river, and it is one of three places in the Archdiocese of Goa dedicated to St. Rita: one church and two chapels.</p>
       <ol class="tl" aria-label="Timeline">
         <li style="--x:0%"><span class="lb"><b>1381</b>Rita is born in Roccaporena</span></li>
         <li style="--x:11.8%"><span class="lb"><b>1457</b>Rita dies in Cascia, 22 May</span></li>
         <li style="--x:33.3%"><span class="lb"><b>1596</b>St. Thomas Church is built in Aldona</span></li>
-        <li style="--x:38%"><span class="lb"><b>1626</b>Rita is beatified</span></li>
-        <li style="--x:74.9%"><span class="lb"><b>1864</b>St. Rita's Chapel is set up in Carona</span></li>
-        <li style="--x:80.5%"><span class="lb"><b>1900</b>Rita is declared a saint</span></li>
+        <li style="--x:59.4%"><span class="lb"><b>1764</b>Her statue comes to Carona</span></li>
+        <li style="--x:74.9%"><span class="lb"><b>1864</b>The chapel is blessed, 28 June</span></li>
         <li class="us" style="--x:100%"><span class="lb"><b>2026</b>Christmas in Carona</span></li>
       </ol>
     </div>
@@ -649,8 +667,8 @@ address{font-style:normal;font-size:clamp(20px,2vw,24px);line-height:1.45;margin
 <footer class="foot">
   <div class="wrap">
     <p class="greet"><span lang="gom">Natalanchi Porbim</span> from Carona.</p>
-    <p>A community-made Christmas site for St. Rita of Cascia Chapel, Carona. For Mass timings, follow the notices at the chapel and from the parish of St. Thomas, Aldona.</p>
-    <p>Sources: St. Thomas Church, Aldona (chapel history); the Sanctuary of Santa Rita da Cascia and Vatican News (St. Rita's life). Carols are public-domain melodies played live in your browser.</p>
+    <p>A community-made Christmas site for St. Rita's Chapel, Carona. For Mass timings and notices, see <a href="https://stritachapelcarona.in/" target="_blank" rel="noopener">the chapel's own website</a>.</p>
+    <p>Sources: St. Rita's Chapel, Carona and St. Thomas Church, Aldona (chapel history and Mass times); the Sanctuary of Santa Rita da Cascia and Vatican News (St. Rita's life). Carols are public-domain melodies played live in your browser.</p>
   </div>
 </footer>
 <div class="toast" id="toast" popover="manual" role="status"></div>
@@ -691,7 +709,7 @@ const ymdIST = date => new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Kolkat
 const dayNo = s => { const [y, m, d] = s.split('-').map(Number); return Date.UTC(y, m - 1, d) / 864e5; };
 const inIST = new Date().getTimezoneOffset() === -330;
 const userTZ = (() => { try { return Intl.DateTimeFormat().resolvedOptions().timeZone; } catch { return ''; } })();
-const XMAS = at('2026-12-25'), SEASON_END = at('2027-01-11');
+const XMAS = at('2026-12-25'), BOXING = at('2026-12-26'), NEW_YEAR = at('2027-01-01'), SEASON_END = at('2027-01-11');
 const downloadsNS = (window.claude && typeof window.claude.use === 'function') ? window.claude.use('downloads').catch(() => null) : Promise.resolve(null);
 const toastEl = $('#toast');
 let toastTimer = 0;
@@ -902,20 +920,21 @@ safe('lantern', () => {
 
 /* ---------- Hero: countdown ---------- */
 safe('countdown', () => {
-  const el = $('#count'), loc = $('#local');
+  const el = $('#count'), loc = $('#local'), tr = $('.tr');
   const pl = (n, w) => `${n} ${w}${n === 1 ? '' : 's'}`;
   const join = a => a.length < 2 ? (a[0] || '') : a.slice(0, -1).join(', ') + ' and ' + a.at(-1);
+  const left = ms => { const d = Math.floor(ms / 864e5), h = Math.floor(ms % 864e5 / 36e5), m = Math.floor(ms % 36e5 / 6e4), parts = []; if (d) parts.push(pl(d, 'day')); if (h) parts.push(pl(h, 'hour')); if (!d) parts.push(pl(m, 'minute')); return join(parts) || 'a moment'; };
+  const there = d => new Intl.DateTimeFormat(undefined, { weekday: 'short', day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit' }).format(d);
   const tick = () => {
-    const now = Date.now();
-    if (now < XMAS) {
-      const ms = XMAS - now, d = Math.floor(ms / 864e5), h = Math.floor(ms % 864e5 / 36e5), m = Math.floor(ms % 36e5 / 6e4);
-      const parts = []; if (d) parts.push(pl(d, 'day')); if (h) parts.push(pl(h, 'hour')); if (!d) parts.push(pl(m, 'minute'));
-      el.innerHTML = `Christmas reaches Carona in <strong>${join(parts) || 'a moment'}</strong>.`;
-    } else if (now < SEASON_END) el.innerHTML = '<strong>Natal has come to Carona.</strong> The Christmas season runs until 10 January.';
-    else el.innerHTML = 'Thank you for keeping Christmas with us in Carona.';
+    const now = Date.now(); let local = '';
+    if (now < XMAS) { el.innerHTML = `Christmas reaches Carona in <strong>${left(XMAS - now)}</strong>.`; local = `Midnight in Carona is ${there(XMAS)} where you are.`; }
+    else if (now < BOXING) el.innerHTML = '<strong lang="gom">Ailim Natalam!</strong> Christmas is here in Carona.';
+    else if (now < NEW_YEAR) { el.innerHTML = `Christmas is here, and the New Year reaches Carona in <strong>${left(NEW_YEAR - now)}</strong>.`; local = `Midnight in Carona is ${there(NEW_YEAR)} where you are.`; }
+    else if (now < SEASON_END) { el.innerHTML = '<strong>Happy New Year from Carona.</strong> The Christmas season runs until 10 January.'; tr.textContent = 'Happy Christmas and a blessed New Year from our chapel in Carona, to everyone at home and to Goans far away.'; }
+    else { el.innerHTML = 'Thank you for keeping Christmas with us in Carona.'; tr.textContent = 'With love from our chapel in Carona, to everyone at home and to Goans far away.'; }
+    loc.textContent = inIST ? '' : local;
   };
   tick(); setInterval(tick, 15000);
-  if (!inIST && Date.now() < XMAS) loc.textContent = `Midnight in Carona is ${new Intl.DateTimeFormat(undefined, { weekday: 'short', day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit' }).format(XMAS)} where you are.`;
 });
 
 /* ---------- Story: rose ---------- */
@@ -948,7 +967,9 @@ safe('season', () => {
 
   const zones = $('#zones');
   const Z = [['Dubai', 'Asia/Dubai'], ['Doha', 'Asia/Qatar'], ['Kuwait', 'Asia/Kuwait'], ['London', 'Europe/London'], ['Lisbon', 'Europe/Lisbon'], ['Toronto', 'America/Toronto'], ['Sydney', 'Australia/Sydney']];
-  const zf = tz => new Intl.DateTimeFormat('en-GB', { timeZone: tz, weekday: 'short', day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit', hour12: true }).format(XMAS);
+  const moment = Date.now() < XMAS ? [XMAS, 'When Christmas begins in Carona'] : Date.now() < NEW_YEAR ? [NEW_YEAR, 'When the New Year begins in Carona'] : null;
+  if (moment) $('#zh').textContent = moment[1]; else { $('#zh').hidden = true; zones.hidden = true; }
+  const zf = tz => new Intl.DateTimeFormat('en-GB', { timeZone: tz, weekday: 'short', day: 'numeric', month: 'short', hour: 'numeric', minute: '2-digit', hour12: true }).format(moment ? moment[0] : XMAS);
   let rows = `<li><span>Carona</span><b>${zf('Asia/Kolkata')}</b></li>`;
   if (!inIST && userTZ && !Z.some(z => z[1] === userTZ)) rows += `<li class="me"><span>Where you are</span><b>${zf(userTZ)}</b></li>`;
   rows += Z.map(([c, tz]) => `<li${tz === userTZ ? ' class="me"' : ''}><span>${c}${tz === userTZ ? ' (you)' : ''}</span><b>${zf(tz)}</b></li>`).join('');
